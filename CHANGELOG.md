@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.1
+
+- Updated for World of Warcraft 12.1.7. Recipe data regenerated from the 12.1.7 client: the five lures and their reagents are unchanged.
+
 ## v1.1.0
 
 - Counts can come from **Syndicator**, **Altoholic** or **Warband Nexus**, so the
